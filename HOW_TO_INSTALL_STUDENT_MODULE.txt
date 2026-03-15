@@ -1,0 +1,29 @@
+FILES TO COPY INTO YOUR PROJECT
+
+Required pages:
+- manage_students.php
+- add_student.php
+- edit_student.php
+
+Required support files because your uploaded zip was missing them:
+- config/auth.php
+- config/db.php
+- helpers/functions.php
+- assets/css/styles.css
+
+Optional patch already included in the full updated project:
+- admin_dashboard.php (Students sidebar link points to manage_students.php)
+
+STEPS
+1. Import database.sql into phpMyAdmin using database name: school_db
+2. Put the project folder inside C:\xampp\htdocs\
+3. Check config/db.php and make sure MySQL settings match your XAMPP
+4. Open login.php and sign in using:
+   username: admin
+   password: admin123
+5. Open manage_students.php to test Add, Edit, Delete
+
+NOTES
+- School ID uses the existing column students.student_no
+- Duplicate School IDs are blocked in Add and Edit pages
+- Delete is handled inside manage_students.php using POST
